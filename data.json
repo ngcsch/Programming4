@@ -1,0 +1,102 @@
+{
+    "introText": "Middle-earth is a vast and intricate world created by J.R.R. Tolkien. From the Shire's peace to Mordor's fiery gaze, every corner holds a story. This guide will walk you through notable races, historical events, and powerful artifacts that shape the Third Age. Whether you're a newcomer or a seasoned loremaster, our curated content provides unique insights into the cultures of Elves, Dwarves, Hobbits, and Men. Let the journey begin!",
+    "accordionItems": [
+        {
+            "title": "The Shire",
+            "content": "The idyllic homeland of Hobbits. Known for its rolling hills, cozy hobbit-holes, and the famous Bilbo & Frodo Baggins. The Shire remains a symbol of peace and simplicity before the War of the Ring."
+        },
+        {
+            "title": "Rivendell",
+            "content": "The Elven refuge of Elrond. It is a haven of knowledge, healing, and council. The Fellowship of the Ring was formed here, marking a pivotal moment in the quest to destroy the One Ring."
+        },
+        {
+            "title": "Moria",
+            "content": "The ancient Dwarven kingdom beneath the Misty Mountains. Once thriving with mithril mines, now a dark place infested with Orcs and the terrifying Balrog. Gandalf's stand against the Durin's Bane is legendary."
+        },
+        {
+            "title": "Mordor",
+            "content": "The dark land of Sauron. Dominated by Mount Doom (Orodruin), this volcanic wasteland is the only place where the One Ring can be unmade. A place of dread, sorcery, and countless Orc legions."
+        },
+        {
+            "title": "Rohan",
+            "content": "The land of the Horse-lords, known for its vast plains and mighty cavalry. King Théoden and the Rohirrim played a crucial role in the Battle of the Pelennor Fields."
+        },
+        {
+            "title": "Gondor",
+            "content": "The great Númenórean kingdom in the south, with its capital Minas Tirith. Under the stewardship of Denethor and later King Aragorn, Gondor defends the free peoples against Sauron's onslaught."
+        }
+    ],
+    "timelineEvents": [
+        {
+            "event": "Creation of the One Ring",
+            "age": "Second Age",
+            "year": "1600 SA",
+            "significance": "Sauron forges the Ring in Mount Doom."
+        },
+        {
+            "event": "Last Alliance of Elves and Men",
+            "age": "Second Age",
+            "year": "3434 SA",
+            "significance": "Defeat of Sauron; Isildur takes the Ring."
+        },
+        {
+            "event": "The Quest of Erebor",
+            "age": "Third Age",
+            "year": "2941 TA",
+            "significance": "Bilbo finds the Ring; the Lonely Mountain reclaimed."
+        },
+        {
+            "event": "Council of Elrond",
+            "age": "Third Age",
+            "year": "3018 TA",
+            "significance": "The Fellowship of the Ring is formed."
+        },
+        {
+            "event": "Battle of the Pelennor Fields",
+            "age": "Third Age",
+            "year": "3019 TA",
+            "significance": "Decisive victory for Gondor and Rohan."
+        },
+        {
+            "event": "The Ring Destroyed",
+            "age": "Third Age",
+            "year": "3019 TA",
+            "significance": "Sauron defeated; Aragorn crowned King."
+        }
+    ],
+    "carouselSlides": [
+        {
+            "type": "image",
+            "src": "assets/The Shire.jpeg",
+            "title": "The Peaceful Shire",
+            "caption": "Hobbiton - where adventures begin."
+        },
+        {
+            "type": "image",
+            "src": "assets/Rivendell.jpeg",
+            "title": "Rivendell - Last Homely House",
+            "caption": "Elrond's refuge of wisdom."
+        },
+        {
+            "type": "image",
+            "src": "assets/Misty Mountains.jpeg",
+            "title": "Misty Mountains",
+            "caption": "Path of the Fellowship, danger and wonder."
+        },
+        {
+            "type": "image",
+            "src": "assets/Minas Tirith.jpeg",
+            "title": "Minas Tirith, White City",
+            "caption": "Last bastion against darkness."
+        }
+    ],
+    "realms": [
+        "The Shire",
+        "Rivendell",
+        "Rohan",
+        "Gondor",
+        "Moria",
+        "Lothlórien",
+        "Mirkwood"
+    ]
+}
